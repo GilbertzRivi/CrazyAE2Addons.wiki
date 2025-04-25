@@ -1,7 +1,7 @@
 # Contents
 
 - [Home](home.md)
-- [Features](features.md)
+- [Features](features)
   - [Ampere Meter](features/quirky/ampere_meter.md)
   - [Crafting Canceller](features/quirky/crafting_canceller.md)
   - [Right Click Provider](features/quirky/right_click_provider.md)
