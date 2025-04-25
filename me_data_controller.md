@@ -12,4 +12,4 @@ The ME Data Controller is the heart of Crazy AE2 Addons data system. It stores n
    - Some blocks on your network send variables into the controller.
    - All blocks monitoring that variable get instantly updated when the value changes.
 
-Keep exactly one ME Data Controller in your network if you want to use data variable system from Crazy AE2 Addons.
+Keep exactly one ME Data Controller in your network if you want to use data variable feature of Crazy AE2 Addons.
