@@ -7,7 +7,7 @@ The Data Processor is an advanced block that allows you to perform basic logical
 1. **Place the block**: Connect the Data Processor to your ME network.
 2. **Input a variable**: Right click the block and type in the name of a variable you want to operate on. Must start with a `&`.
 3. **Insert cards**:
-   - Place logic or math cards (like Add, Sub, Mul, Div, Min, Max, etc.) into the slots.
+   - Place [Logic Cards](logic_cards) into the slots.
    - Each card represents an operation that will be performed.
 4. **Configure operations**:
    - Click the wrench button next to a card slot to open detailed settings.
