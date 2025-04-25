@@ -1,5 +1,7 @@
 # NBT Export Bus
 
+**To turn it off, save the filter when nothing is in the input box.**
+
 The NBT Export Bus part lets you export items from your ME network based on their NBT data. You can enter any valid NBT tag string to filter which items will be sent out, and choose whether items must match every tag or just one of them. It also supports a wildcard: `ANY`, when you don't want to specify the exact tag, when just the existence of it is enough. Example: `{StoredEnchantments:ANY}`
 
 ## How to Use
@@ -11,5 +13,3 @@ The NBT Export Bus part lets you export items from your ME network based on thei
 5. **Save**: Click Save. The bus will now pull matching items from your ME storage and deposit them into the connected inventory.
 
 With the NBT Export Bus set to `{ANY:ANY}` and `Match Any` selected, you can easily export all items that have any NBT tag attached out of your ME system.  
-
-To turn it off, save the filter when nothing is in the input box.
