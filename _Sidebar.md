@@ -1,22 +1,31 @@
+
 - [Home](home)
 - [Features](features)
-  - [Ampere Meter](ampere_meter)
-  - [Crafting Canceller](crafting_canceller)
-  - [Right Click Provider](right_click_provider)
-  - [Crazy Pattern Modifier](crazy_pattern_modifier)
-  - [Crazy Pattern Multiplier](crazy_pattern_multiplier)
-  - [Chunky Fluid P2P Tunnel](chunky_fluid_p2p_tunnel)
-  - [Round Robin Item P2P Tunnel](round_robin_item_p2p_tunnel)
-  - [NBT Export Bus](nbt_export_bus)
-  - [Circuited Pattern Provider](circuited_pattern_provider)
-  - [Impulsed Pattern Provider](impulsed_pattern_provider)
-  - [Signalling Interface](signalling_interface)
-  - [Data Tracker](data_tracker)
-  - [Energy Exporter](energy_exporter)
-  - [Entity Ticker](entity_ticker)
-  - [ME Data Controller](me_data_controller)
-  - [Data Processor](data_processor)
-  - [Isolated Data Processor](isolated_data_processor)
-  - [Data Extractor](data_extractor)
-  - [Display](display)
-  - [Logic Cards](logic_cards)
+
+#### Crafting and Patterns
+- [Crazy Pattern Modifier](crazy_pattern_modifier)
+- [Crazy Pattern Multiplier](crazy_pattern_multiplier)
+- [Circuited Pattern Provider](circuited_pattern_provider)
+- [Impulsed Pattern Provider](impulsed_pattern_provider)
+- [Signalling Interface](signalling_interface)
+
+#### Monitoring and Automation
+- [Ampere Meter](ampere_meter)
+- [Crafting Canceller](crafting_canceller)
+- [Entity Ticker](entity_ticker)
+- [Right Click Provider](right_click_provider)
+
+#### Energy and Item Transfer
+- [Chunky Fluid P2P Tunnel](chunky_fluid_p2p_tunnel)
+- [Energy Exporter](energy_exporter)
+- [Round Robin Item P2P Tunnel](round_robin_item_p2p_tunnel)
+- [NBT Export Bus](nbt_export_bus)
+
+#### Data Variables
+- [ME Data Controller](me_data_controller)
+- [Data Extractor](data_extractor)
+- [Data Processor](data_processor)
+- [Isolated Data Processor](isolated_data_processor)
+- [Display](display)
+- [Data Tracker](data_tracker)
+- [Logic Cards](logic_cards)
