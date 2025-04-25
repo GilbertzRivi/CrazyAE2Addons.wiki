@@ -1,4 +1,4 @@
-# Sidebar
+# Contents
 
 - [Home](home.md)
 - [Features](features.md)
