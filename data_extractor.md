@@ -9,7 +9,7 @@ The Data Extractor is a specialized part that reads numeric data from the adjace
 3. **Open its GUI**: Right click the part to view the available data paths.
 4. **Fetch available data**: Click the **Fetch** button to scan the target block entity. The top list will show all numeric fields.
 5. **Select data**: Use the numbered buttons to choose which data value to extract.
-6. **Name your variable**: Enter a variable name (ASCII only) in the text field and click **Save**. This will label the data inside the ME Data Controller.
+6. **Name your variable**: Enter a variable name (ASCII only, and must start with a `&`) in the text field and click **Save**. This will label the data inside the ME Data Controller.
 7. **Set extraction delay**: Enter the number of ticks between reads in the **Delay** field (default 20) and save.
 
 Once configured, the Data Extractor will periodically read the chosen value and send it (with a unique identifier) to the ME Data Controller, where you can later use it in your various logic systems.
