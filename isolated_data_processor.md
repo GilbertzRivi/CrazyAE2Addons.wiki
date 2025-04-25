@@ -6,7 +6,7 @@ The Isolated Data Processor is a high-speed logic block that works similarly to 
 
 1. **Place the block**: Connect the Isolated Data Processor to your ME network.
 2. **Insert cards**:
-   - Put logic or math cards (like Add, Sub, Mul, Div, etc.) into the processor.
+   - Put [Logic Cards](logic_cards) into the processor.
 3. **Configure operations**:
    - Use the wrench button next to each slot to open the settings.
    - Assign inputs (registers, constants, or variables) and define the output.
