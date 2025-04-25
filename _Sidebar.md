@@ -14,7 +14,7 @@
   - [Data Tracker](data_tracker)
   - [Energy Exporter](energy_exporter)
   - [Entity Ticker](entity_ticker)
-  - [ME Data Controller Block](me_data_controller_block)
+  - [ME Data Controller](me_data_controller)
   - [Data Processor](data_processor)
   - [Isolated Data Processor](isolated_data_processor)
   - [Data Extractor](data_extractor)
