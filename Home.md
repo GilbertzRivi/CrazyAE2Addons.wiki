@@ -12,10 +12,5 @@ Crazy AE2 Addons is a mod expanding the capabilities of Applied Energistics 2 by
 
 Crazy AE2 Addons builds upon vanilla AE2 mechanics, requiring *almost* all its blocks to be part of an ME network to operate. It adds a suite of utilities ranging from pattern modifiers to data controllers.
 
-## Installation
+## Chanced recipes: [Impulsed Pattern Provider](impulsed_pattern_provider)
 
-```
-1. Download the latest Crazy AE2 Addons .jar from the Releases section.
-2. Place the .jar into your Minecraft `mods` folder.
-3. Launch Minecraft with the Forge profile.
-```
