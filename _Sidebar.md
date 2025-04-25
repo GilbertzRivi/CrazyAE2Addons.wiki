@@ -1,6 +1,6 @@
 - [Home](home)
 - [Features](features)
-  - [Ampere Meter](features/ampere_meter)
+  - [Ampere Meter](ampere_meter)
   - [Crafting Canceller](features/crafting_canceller)
   - [Right Click Provider](features/right_click_provider)
   - [Crazy Pattern Modifier](features/crazy_pattern_modifier)
