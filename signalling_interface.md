@@ -16,3 +16,7 @@ The Signalling Interface is a smart block that emits a redstone pulse whenever s
 - **Redstone Card**: Enables the interface to emit output pulses when thresholds are crossed.
 - **Inverter Card**: Flips the trigger, so you get pulses on removals or when counts go below thresholds instead of on additions.
 - **Fuzzy Card**: Allows wildcard NBT matching for items, useful for monitoring enchanted or custom-tagged items.
+
+---
+
+The best companion of the [Impulsed Pattern Provider](impulsed_pattern_provider)
