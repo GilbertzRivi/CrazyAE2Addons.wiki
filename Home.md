@@ -4,7 +4,7 @@ Crazy AE2 Addons is a mod expanding the capabilities of Applied Energistics 2 by
 
 ## Table of Contents
 
-- [Features](https://github.com/GilbertzRivi/CrazyAE2Addons/wiki/Features)
+- [Features](features)
 - [Contributing](https://github.com/GilbertzRivi/CrazyAE2Addons/blob/main/CONTRIBUTING.md)
 - [License](https://github.com/GilbertzRivi/CrazyAE2Addons?tab=MIT-1-ov-file)
 
