@@ -2,7 +2,8 @@
 
 - [Home](home)
 - [Features](features)
-- [Data Variables](data_variables)
+
+## Variables Tutorial](data_variables)
 
 #### Crafting and Patterns
 - [Crazy Pattern Modifier](crazy_pattern_modifier)
