@@ -1,4 +1,4 @@
-# Crafting Canceller
+# Crafting Canceler
 
 The Crafting Canceller is a helpful block that watches your ME network for any crafting jobs that have stalled. If a recipe doesn’t make progress for longer than you allow, the Canceller cancels and immediately restarts it, keeping your automation flowing without manual fixes.
 
