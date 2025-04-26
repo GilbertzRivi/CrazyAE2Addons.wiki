@@ -197,6 +197,12 @@ Output = Input 1 * Input 2
 #### DIV
 Output = Input 1 / Input 2
 
+#### BSR
+Output = Input 1 >> Input 2
+
+#### BSL
+Output = Input 1 << Input 2
+
 #### HIT
 If Input 1 > 0 then hop to the slot with the number of Input 2
 
