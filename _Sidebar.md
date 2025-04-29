@@ -37,3 +37,4 @@
 #### Mob storage
 - [Mob Annihilation Plane](mob_annihilation_plane)
 - [Mob Export Bus](mob_export_bus)
+- [Mob Farm Multiblock](mob_farm_multiblock)
