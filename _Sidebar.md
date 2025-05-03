@@ -15,6 +15,7 @@
 
 #### Monitoring and Automation
 - [Ampere Meter](ampere_meter)
+- [Auto Enchanter](auto_enchanter)
 - [Crafting Canceler](crafting_canceler)
 - [Entity Ticker](entity_ticker)
 - [Right Click Provider](right_click_provider)
