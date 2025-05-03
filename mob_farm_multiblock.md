@@ -1,50 +1,59 @@
+
 # Mob Farm Controller
 
 The Mob Farm Controller is the heart of an automatic, multi-block mob farming system. It simulates killing mobs stored in your ME network and generates drops and experience shards, and stores them directly into the system, **excluding** any **NBT** or **unstackable** items.
 
-- **C – Mob Farm Controller**
 - **W – Mob Farm Wall Block**
 - **L – Mob Farm Collector Block**
-- **D – Mob Farm Damage Module Block or Mob Farm Wall Block** (machine speed depends on the amount of the damage blocks used)
 - **I – Mob Farm Input Block**
+- **D – Mob Farm Damage Module Block or Mob Farm Wall Block** (machine speed depends on the amount of the damage blocks used)
 
-#### Layer 1 (bottom Y=0):
+#### Layer 1:
 ```
 W W W W W
+W W W W W 
+W W W W W 
+W W W W W 
+W W W W W 
+```
+
+#### Layer 2:
+```
 W W W W W
-W W W W W
-W W W W W
+W L L L W 
+W L L L W
+W L L L W
+W W W W W 
+```
+
+#### Layer 3:
+```
+W W W W W 
+W D D D W
+W D I D W 
+W D D D W 
 W W W W W
 ```
 
-#### Layer 2 (Y=1):
+#### Layer 4:
 ```
-W W C W W
+W W W W W
+W D D D W
+W D I D W 
+W D D D W
+W W W W W
+```
+
+#### Layer 5:
+```
+W W W W W
 W L L L W
 W L L L W
 W L L L W
 W W W W W
 ```
 
-#### Layer 3 (Y=2):
-```
-W W W W W
-W D D D W
-W D I D W
-W D D D W
-W W W W W
-```
-
-#### Layer 4 (Y=3):
-```
-W W W W W
-W D D D W
-W D I D W
-W D D D W
-W W W W W
-```
-
-#### Layer 5 (top Y=4):
+#### Layer 6:
 ```
 W W W W W
 W W W W W
@@ -56,17 +65,17 @@ W W W W W
 ## How to Use
 
 1. **Build the Multiblock Structure**
-   - Arrange blocks in a 5x5x5 cube in a pattern described above.
- 
+    - Arrange blocks in a 5x5x5 cube in a pattern described above.
+
 2. **Power the Controller**
-   - Connect the Mob Farm Controller to an active ME network.
+    - Connect the Mob Farm Controller to an active ME network.
 
 3. **Setup in GUI**
-   - Configure which mobs should be processed.
-   - Optional: Set the item that will be used to kill the mobs.
+    - Configure which mobs should be processed.
+    - Optional: Set the item that will be used to kill the mobs.
 
 4. **Insert Upgrade Cards (Optional)**
-   - Install Looting/Experience/Acceleration Upgrade Cards.
+    - Install Looting/Experience/Acceleration Upgrade Cards.
 
 ---
 
