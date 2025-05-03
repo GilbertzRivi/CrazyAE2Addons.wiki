@@ -71,3 +71,10 @@ W W W W W
 - Every 20 ticks, some mobs are inserted into the ME network.
 - The controller reads the mob type.
 - No real mob spawns - just clean, repeatable mob capture.
+
+---
+
+## Important Notes
+
+- **Requires correct multiblock structure**: If broken, the controller will stop.
+- **No real mobs spawned**: No lag, no danger.
