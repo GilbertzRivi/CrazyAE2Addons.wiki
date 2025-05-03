@@ -1,24 +1,42 @@
-# Features
 
-Below is a list of all features included in Crazy AE2 Addons. Click each link for detailed documentation.
+## [Variables Tutorial](data_variables)
 
-  - [Ampere Meter](Ampere_Meter)
-  - [Crafting Canceller](Crafting_Canceller)
-  - [Right Click Provider](Right_Click_Provider)
-  - [Crazy Pattern Modifier](Crazy_Pattern_Modifier)
-  - [Crazy Pattern Multiplier](Crazy_Pattern_Multiplier)
-  - [Chunky Fluid P2P Tunnel](Chunky_Fluid_P2P_Tunnel)
-  - [Round Robin Item P2P Tunnel](Round_Robin_Item_P2P_Tunnel)
-  - [NBT Export Bus](NBT_Export_Bus)
-  - [Circuited Pattern Provider](Circuited_Pattern_Provider)
-  - [Impulsed Pattern Provider](Impulsed_Pattern_Provider)
-  - [Signalling Interface](Signalling_Interface)
-  - [Data Tracker](Data_Tracker)
-  - [Energy Exporter](Energy_Exporter)
-  - [Entity Ticker](Entity_Ticker)
-  - [ME Data Controller Block](ME_Data_Controller_Block)
-  - [Data Processor](Data_Processor)
-  - [Isolated Data Processor](Isolated_Data_Processor)
-  - [Data Extractor](Data_Extractor)
-  - [Display](Display)
-  - [Logic Cards](Logic_Cards)
+## Overview
+
+- [Home](home)
+- [Features](features)
+
+#### Crafting and Patterns
+- [Crazy Pattern Modifier](crazy_pattern_modifier)
+- [Crazy Pattern Multiplier](crazy_pattern_multiplier)
+- [Circuited Pattern Provider](circuited_pattern_provider)
+- [Impulsed Pattern Provider](impulsed_pattern_provider)
+- [Signalling Interface](signalling_interface)
+
+#### Monitoring and Automation
+- [Ampere Meter](ampere_meter)
+- [Auto Enchanter](auto_enchanter)
+- [Crafting Canceler](crafting_canceler)
+- [Entity Ticker](entity_ticker)
+- [Right Click Provider](right_click_provider)
+
+#### Energy and Item Transfer
+- [Chunky Fluid P2P Tunnel](chunky_fluid_p2p_tunnel)
+- [Energy Exporter](energy_exporter)
+- [Round Robin Item P2P Tunnel](round_robin_item_p2p_tunnel)
+- [NBT Export Bus](nbt_export_bus)
+
+#### Data Variables
+- [ME Data Controller](me_data_controller)
+- [Data Extractor](data_extractor)
+- [Data Processor](data_processor)
+- [Isolated Data Processor](isolated_data_processor)
+- [Display](display)
+- [Data Tracker](data_tracker)
+- [Logic Cards](logic_cards)
+
+#### Mob storage
+- [Mob Annihilation Plane](mob_annihilation_plane)
+- [Mob Export Bus](mob_export_bus)
+- [Mob Farm Multiblock](mob_farm_multiblock)
+- [Spawner Controller Multiblock](spawner_controller)
