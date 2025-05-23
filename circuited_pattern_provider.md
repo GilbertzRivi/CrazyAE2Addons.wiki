@@ -1,12 +1,13 @@
 # Circuited Pattern Provider
 
+# **The block itself has been deleted from the mod, as its function is now held by all other pattern providers!**
+
 Available only when GregTech is also on the mod list.
 
 The Circuited Pattern Provider is a drop-in replacement for the standard AE2 Pattern Provider. It adds one extra feature: when you use a pattern that carries a `circuit` tag (set with the Crazy Pattern Modifier), the provider will automatically load that circuit into every connected GregTech machine before crafting.
 
 - Works through interface + storage bus combo (storage bus must be upgraded with the circuit upgrade card). 
 - Works through pattern P2P's from modern AE2 additions.
-- Works through any combo of the interface + storage bus + pattern P2P.
 
 ## How to Use
 
