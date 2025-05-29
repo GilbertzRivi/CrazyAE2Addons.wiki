@@ -2,7 +2,7 @@
 
 The best companion of the [Impulsed Pattern Provider](impulsed_pattern_provider)
 
-The Signalling Interface is a smart block that emits a redstone pulse whenever selected items change in quantity. It’s perfect for creating automatic alerts, gating systems, or triggering other redstone-based machines when materials arrive or leave your storage.
+The Signalling Interface is a smart block that emits a redstone pulse whenever selected items change in quantity. It’s perfect for creating automatic alerts, gating systems, or triggering other redstone-based machines when materials arrive or leave your storage. **Its also important not to insert into this interface using AE2, because it may skip the interface and go instantly to the network storage.**
 
 ## How to Use
 
