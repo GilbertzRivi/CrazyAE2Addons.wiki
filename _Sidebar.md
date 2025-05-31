@@ -9,6 +9,8 @@
 #### Crafting and Patterns
 - [Crazy Pattern Modifier](crazy_pattern_modifier)
 - [Crazy Pattern Multiplier](crazy_pattern_multiplier)
+- [Crazy Emitter Multiplier](crazy_emitter_multiplier)
+- [Crazy Calculator](crazy_calculator)
 - [Circuited Pattern Provider](circuited_pattern_provider)
 - [Impulsed Pattern Provider](impulsed_pattern_provider)
 - [Signalling Interface](signalling_interface)
@@ -19,6 +21,7 @@
 - [Crafting Canceler](crafting_canceler)
 - [Entity Ticker](entity_ticker)
 - [Right Click Provider](right_click_provider)
+- [Ejector](ejector)
 
 #### Energy and Item Transfer
 - [Chunky Fluid P2P Tunnel](chunky_fluid_p2p_tunnel)
