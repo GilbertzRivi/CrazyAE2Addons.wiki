@@ -66,7 +66,7 @@ W W W W W
 ## How to Use
 
 1. **Build the Multiblock Structure**
-    - Arrange blocks in a 5x5x5 cube in a pattern described above.
+    - Arrange blocks in a 5x5x6 cube in a pattern described above.
 
 2. **Power the Controller**
     - Connect the Mob Farm Controller to an active ME network.
