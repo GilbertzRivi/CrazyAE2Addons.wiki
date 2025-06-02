@@ -6,7 +6,8 @@ The Mob Farm Controller is the heart of an automatic, multi-block mob farming sy
 - **W – Mob Farm Wall Block**
 - **L – Mob Farm Collector Block**
 - **I – Mob Farm Input Block**
-- **D – Mob Farm Damage Module Block or Mob Farm Wall Block** (machine speed depends on the amount of the damage blocks used)
+- **D – Mob Farm Damage Block or Mob Farm Wall Block** (machine speed depends on the amount of the damage blocks used)
+- **C - Mob Farm Controller Block**
 
 #### Layer 1:
 ```
@@ -14,7 +15,7 @@ W W W W W
 W W W W W 
 W W W W W 
 W W W W W 
-W W W W W 
+W W C W W 
 ```
 
 #### Layer 2:
