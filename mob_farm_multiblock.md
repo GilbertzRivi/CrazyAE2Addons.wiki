@@ -1,5 +1,5 @@
 
-# Mob Farm Controller
+# Mob Farm
 
 The Mob Farm Controller is the heart of an automatic, multi-block mob farming system. It simulates killing mobs stored in your ME network and generates drops and experience shards, and stores them directly into the system, **excluding** any **NBT** or **unstackable** items.
 
