@@ -1,11 +1,12 @@
-# Spawner Controller
+# Spawner Extractor
 
-The Spawner Controller is a multiblock system that simulates mob spawning from real Spawner blocks and inserts mobs directly into your ME network. This lets you capture mobs automatically without lag or real entity spawns.
+The Spawner Extractor is a multiblock system that simulates mob spawning from real Spawner blocks and inserts mobs directly into your ME network. This lets you capture mobs automatically without lag or real entity spawns.
 
-- **W** – Spawner Controller Wall Block
+- **W** – Spawner Extractor Wall Block
+- **C** - Spawner Extractor Controller Block
 - **G** – Vibrant Quartz Glass
-- **A** – Air
 - **S** – Minecraft Spawner Block
+- **A** – Air 
 
 #### Layer 1:
 ```
@@ -13,7 +14,7 @@ W W W W W
 W W W W W
 W W W W W
 W W W W W
-W W W W W
+W W C W W
 ```
 
 #### Layer 2:
