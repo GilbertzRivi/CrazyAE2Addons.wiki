@@ -14,6 +14,7 @@
 - [Circuited Pattern Provider](circuited_pattern_provider)
 - [Impulsed Pattern Provider](impulsed_pattern_provider)
 - [Signalling Interface](signalling_interface)
+- [Exclusive Mode](exclusive_mode)
 
 #### Monitoring and Automation
 - [Ampere Meter](ampere_meter)
