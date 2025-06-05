@@ -15,6 +15,7 @@
 - [Impulsed Pattern Provider](impulsed_pattern_provider)
 - [Signalling Interface](signalling_interface)
 - [Exclusive Mode](exclusive_mode)
+- [Crafting Scheduler](crafting_scheduler)
 
 #### Monitoring and Automation
 - [Ampere Meter](ampere_meter)
