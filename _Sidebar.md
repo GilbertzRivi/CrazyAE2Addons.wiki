@@ -24,7 +24,7 @@
 - [Entity Ticker](entity_ticker)
 - [Right Click Provider](right_click_provider)
 - [Ejector](ejector)
-- [Redstone Emitter](redstone_emitter))
+- [Redstone Emitter](redstone_emitter)
 - [Redstone Terminal](redstone_terminal)
 
 #### Energy and Item Transfer
