@@ -16,6 +16,8 @@
 - [Signalling Interface](signalling_interface)
 - [Exclusive Mode](exclusive_mode)
 - [Crafting Scheduler](crafting_scheduler)
+- [Crazy Pattern Provider](crazy_pattern_provider)
+- [Reinforced Matter Condenser](reinforced_matter_condenser)
 
 #### Monitoring and Automation
 - [Ampere Meter](ampere_meter)
@@ -32,6 +34,8 @@
 - [Energy Exporter](energy_exporter)
 - [Round Robin Item P2P Tunnel](round_robin_item_p2p_tunnel)
 - [NBT Export Bus](nbt_export_bus)
+- [Extracting FE P2P Tunnel](extracting_fe_p2p_tunnel)
+- [Penrose Sphere](penrose_sphere)
 
 #### Data Variables
 - [ME Data Controller](me_data_controller)
