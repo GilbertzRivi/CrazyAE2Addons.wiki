@@ -9,9 +9,15 @@
 #### Crafting and Patterns
 - [Crazy Pattern Modifier](crazy_pattern_modifier)
 - [Crazy Pattern Multiplier](crazy_pattern_multiplier)
+- [Crazy Emitter Multiplier](crazy_emitter_multiplier)
+- [Crazy Calculator](crazy_calculator)
 - [Circuited Pattern Provider](circuited_pattern_provider)
 - [Impulsed Pattern Provider](impulsed_pattern_provider)
 - [Signalling Interface](signalling_interface)
+- [Exclusive Mode](exclusive_mode)
+- [Crafting Scheduler](crafting_scheduler)
+- [Crazy Pattern Provider](crazy_pattern_provider)
+- [Reinforced Matter Condenser](reinforced_matter_condenser)
 
 #### Monitoring and Automation
 - [Ampere Meter](ampere_meter)
@@ -19,12 +25,17 @@
 - [Crafting Canceler](crafting_canceler)
 - [Entity Ticker](entity_ticker)
 - [Right Click Provider](right_click_provider)
+- [Ejector](ejector)
+- [Redstone Emitter](redstone_emitter)
+- [Redstone Terminal](redstone_terminal)
 
 #### Energy and Item Transfer
 - [Chunky Fluid P2P Tunnel](chunky_fluid_p2p_tunnel)
 - [Energy Exporter](energy_exporter)
 - [Round Robin Item P2P Tunnel](round_robin_item_p2p_tunnel)
 - [NBT Export Bus](nbt_export_bus)
+- [Extracting FE P2P Tunnel](extracting_fe_p2p_tunnel)
+- [Penrose Sphere](penrose_sphere)
 
 #### Data Variables
 - [ME Data Controller](me_data_controller)
@@ -37,6 +48,7 @@
 
 #### Mob storage
 - [Mob Annihilation Plane](mob_annihilation_plane)
+- [Mob Formation Plane](mob_formation_plane)
 - [Mob Export Bus](mob_export_bus)
 - [Mob Farm Multiblock](mob_farm_multiblock)
-- [Spawner Controller Multiblock](spawner_controller)
+- [Spawner Extractor Multiblock](spawner_extractor_multiblock)
