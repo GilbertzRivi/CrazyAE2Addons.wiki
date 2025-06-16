@@ -9,41 +9,172 @@ The Penrose Sphere is a late-game multiblock power generator that filled with **
 The structure is a 7x7x3 multiblock. It includes Penrose Frames, Penrose Coils, and mandatory air gaps.
 
 - **F** – Penrose Frame Block
-- **E** – Penrose Coil Block
+- **O** – Penrose Coil Block
 - **C** – Penrose Controller Block
-- **A** – Air 
 
 #### Layer 1:
 ```
-F F F F F F F
-F F F F F F F
-F F F F F F F
-F F F F F F F
-F F F F F F F
-F F F F F F F
-F F F C F F F
+F F F F F F F F F F F
+F . . . . . . . . . F
+F . . . . . . . . . F
+F . . . F O F . . . F
+F . . F F O F F . . F
+F . . O O O O O . . F
+F . . F F O F F . . F
+F . . . F O F . . . F
+F . . . . . . . . . F
+F . . . . . . . . . F
+F F F F F F F F F F F
 ```
 
 #### Layer 2:
 ```
-F E E E E E F
-E A A A A A E
-E A A A A A E
-E A A F A A E
-E A A A A A E
-E A A A A A E
-F E E E E E F
+F . . . . . . . . . F
+. . . . . . . . . . .
+. . . F F O F F . . .
+. . F F . . . F F . .
+. . F . . . . . F . .
+. . O . . . . . O . .
+. . F . . . . . F . .
+. . F F . . . F F . .
+. . . F F O F F . . .
+. . . . . . . . . . .
+F . . . . . . . . . F
 ```
 
 #### Layer 3:
 ```
-F F F F F F F
-F F F F F F F
-F F F F F F F
-F F F F F F F
-F F F F F F F
-F F F F F F F
-F F F F F F F
+F . . . . . . . . . F
+. . . F F O F F . . .
+. . F F . . . F F . .
+. F F . . . . . F F .
+. F . . . . . . . F .
+. O . . . . . . . O .
+. F . . . . . . . F .
+. F F . . . . . F F .
+. . F F . . . F F . .
+. . . F F O F F . . .
+F . . . . . . . . . F
+```
+
+#### Layer 4:
+```
+F . . . F O F . . . F
+. . F F F . F F F . .
+. F F . . . . . F F .
+. F . . . . . . . F .
+F F . . . . . . . F F
+O . . . . . . . . . O
+F F . . . . . . . F F
+. F . . . . . . . F .
+. F F . . . . . F F .
+. . F F F . F F F . .
+F . . . F O F . . . F
+```
+
+#### Layer 5:
+```
+F . . F F O F F . . F
+. . F F . . . F F . .
+. F . . . . . . . F .
+F F . . . . . . . F F
+F . . . . . . . . . F
+O . . . . . . . . . O
+F . . . . . . . . . F
+F F . . . . . . . F F
+. F . . . . . . . F .
+. . F F . . . F F . .
+F . . F F O F F . . F
+```
+
+#### Layer 6:
+```
+F . . O O O O O . . F
+. . O . . . . . O . .
+. O . . . . . . . O .
+O . . . . . . . . . O
+O . . . . . . . . . O
+O . . . . . . . . . O
+O . . . . . . . . . O
+O . . . . . . . . . O
+. O . . . . . . . O .
+. . O . . . . . O . .
+F . . O O C O O . . F
+```
+
+#### Layer 7:
+```
+F . . F F O F F . . F
+. . F F . . . F F . .
+. F . . . . . . . F .
+F F . . . . . . . F F
+F . . . . . . . . . F
+O . . . . . . . . . O
+F . . . . . . . . . F
+F F . . . . . . . F F
+. F . . . . . . . F .
+. . F F . . . F F . .
+F . . F F O F F . . F
+```
+
+#### Layer 8:
+```
+F . . . F O F . . . F
+. . F F F . F F F . .
+. F F . . . . . F F .
+. F . . . . . . . F .
+F F . . . . . . . F F
+O . . . . . . . . . O
+F F . . . . . . . F F
+. F . . . . . . . F .
+. F F . . . . . F F .
+. . F F F . F F F . .
+F . . . F O F . . . F
+```
+
+#### Layer 9:
+```
+F . . . . . . . . . F
+. . . F F O F F . . .
+. . F F . . . F F . .
+. F F . . . . . F F .
+. F . . . . . . . F .
+. O . . . . . . . O .
+. F . . . . . . . F .
+. F F . . . . . F F .
+. . F F . . . F F . .
+. . . F F O F F . . .
+F . . . . . . . . . F
+```
+
+#### Layer 10:
+```
+F . . . . . . . . . F
+. . . . . . . . . . .
+. . . F F O F F . . .
+. . F F . . . F F . .
+. . F . . . . . F . .
+. . O . . . . . O . .
+. . F . . . . . F . .
+. . F F . . . F F . .
+. . . F F O F F . . .
+. . . . . . . . . . .
+F . . . . . . . . . F
+```
+
+#### Layer 11:
+```
+F F F F F F F F F F F
+F . . . . . . . . . F
+F . . . . . . . . . F
+F . . . F O F . . . F
+F . . F F O F F . . F
+F . . O O O O O . . F
+F . . F F O F F . . F
+F . . . F O F . . . F
+F . . . . . . . . . F
+F . . . . . . . . . F
+F F F F F F F F F F F
 ```
 
 Once built, the frame blocks will visually indicate if the structure is complete.
