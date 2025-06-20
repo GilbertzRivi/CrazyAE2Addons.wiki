@@ -38,6 +38,7 @@
 - [NBT Storage Bus](nbt_storage_bus)
 - [Extracting P2P Tunnels](extracting_p2p_tunnels)
 - [Penrose Sphere](penrose_sphere)
+- [Wormhole tunnel](wormhole_tunnel)
 
 #### Data Variables
 - [ME Data Controller](me_data_controller)
