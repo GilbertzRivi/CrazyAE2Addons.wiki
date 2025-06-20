@@ -18,6 +18,7 @@
 - [Crafting Scheduler](crafting_scheduler)
 - [Crazy Pattern Provider](crazy_pattern_provider)
 - [Reinforced Matter Condenser](reinforced_matter_condenser)
+- [Stone Cutter Recipes](stone_cutter_recipes)
 
 #### Monitoring and Automation
 - [Ampere Meter](ampere_meter)
