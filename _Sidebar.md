@@ -36,7 +36,7 @@
 - [Round Robin Item P2P Tunnel](round_robin_item_p2p_tunnel)
 - [NBT Export Bus](nbt_export_bus)
 - [NBT Storage Bus](nbt_storage_bus)
-- [Extracting FE P2P Tunnel](extracting_fe_p2p_tunnel)
+- [Extracting P2P Tunnels](extracting_p2p_tunnels)
 - [Penrose Sphere](penrose_sphere)
 
 #### Data Variables
