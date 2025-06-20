@@ -39,6 +39,7 @@
 - [Extracting P2P Tunnels](extracting_p2p_tunnels)
 - [Penrose Sphere](penrose_sphere)
 - [Wormhole tunnel](wormhole_tunnel)
+- [Energy Storage Multiblock](energy_storage_multiblock)
 
 #### Data Variables
 - [ME Data Controller](me_data_controller)
