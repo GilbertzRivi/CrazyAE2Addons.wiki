@@ -49,6 +49,7 @@
 - [Isolated Data Processor](isolated_data_processor)
 - [Display](display)
 - [Data Tracker](data_tracker)
+- [Data Setter](data_setter)
 - [Logic Cards](logic_cards)
 
 #### Mob storage
