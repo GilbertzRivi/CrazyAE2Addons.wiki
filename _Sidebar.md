@@ -20,6 +20,8 @@
 - [Crazy Pattern Provider](crazy_pattern_provider)
 - [Reinforced Matter Condenser](reinforced_matter_condenser)
 - [Stone Cutter Recipes](stone_cutter_recipes)
+- [Auto Builder](auto_builder)
+- [Auto Builder Language](auto_builder_language)
 
 #### Monitoring and Automation
 - [Ampere Meter](ampere_meter)
