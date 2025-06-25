@@ -15,7 +15,6 @@
 - [Crazy Pattern Provider](crazy_pattern_provider)
 - [Impulsed Pattern Provider](impulsed_pattern_provider)
 - [Signalling Interface](signalling_interface)
-- [Exclusive Mode](exclusive_mode)
 - [Crafting Scheduler](crafting_scheduler)
 - [Crazy Pattern Provider](crazy_pattern_provider)
 - [Reinforced Matter Condenser](reinforced_matter_condenser)
