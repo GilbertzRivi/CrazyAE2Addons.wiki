@@ -30,6 +30,7 @@
 - [Ejector](ejector)
 - [Redstone Emitter](redstone_emitter)
 - [Redstone Terminal](redstone_terminal)
+- [Variable Terminal](variable_terminal)
 
 #### Energy and Item Transfer
 - [Chunky Fluid P2P Tunnel](chunky_fluid_p2p_tunnel)
