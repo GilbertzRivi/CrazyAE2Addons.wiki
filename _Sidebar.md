@@ -12,6 +12,7 @@
 - [Crazy Emitter Multiplier](crazy_emitter_multiplier)
 - [Crazy Calculator](crazy_calculator)
 - [Circuited Pattern Provider](circuited_pattern_provider)
+- [Crazy Pattern Provider](crazy_pattern_provider)
 - [Impulsed Pattern Provider](impulsed_pattern_provider)
 - [Signalling Interface](signalling_interface)
 - [Exclusive Mode](exclusive_mode)
