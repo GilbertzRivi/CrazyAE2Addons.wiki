@@ -198,3 +198,20 @@ The language is strict:
 - P(n) with missing ID in block map → error.
 - Unbalanced brackets ({}, (), []) → error.
 - Infinite macro recursion → error after 50 expansions.
+
+## Real scripts 
+
+### clear 20x20x50 area above the builder centered at builder
+```
+0(minecraft:stone)
+|
+[layer](
+X
+10{10{N X} 10{S} E} 10{W}
+10{10{E X} 10{W} S} 10{N}
+10{10{S X} 10{N} W} 10{E}
+10{10{W X} 10{E} N} 10{S}
+)
+|
+50{[layer] U}
+```
