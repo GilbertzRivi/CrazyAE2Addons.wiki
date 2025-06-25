@@ -25,7 +25,6 @@
 - [Auto Enchanter](auto_enchanter)
 - [Crafting Canceler](crafting_canceler)
 - [Entity Ticker](entity_ticker)
-- [Right Click Provider](right_click_provider)
 - [Ejector](ejector)
 - [Redstone Emitter](redstone_emitter)
 - [Redstone Terminal](redstone_terminal)
