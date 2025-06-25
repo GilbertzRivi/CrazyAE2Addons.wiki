@@ -15,5 +15,7 @@ It is perfect for debugging or manually adjusting your automation logic.
    - **Delete** variables (click the "X" next to them).
    - **Add new** variables using the top fields.
 
-> New variables require a name and an integer value.  
-> Changes are applied instantly.
+## Notes
+
+- New variables require a name and an integer value.  
+- Changes are applied instantly.
