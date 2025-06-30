@@ -5,51 +5,13 @@
 The Energy Storage is a multiblock power battery for your ME network. It provides massive AE storage by assembling a structure out of controller, storage, and frame blocks.
 
 Once active, it integrates as a proper AE2 power storage, supplying or accepting energy like any AE2-compatible battery.
+It also has 3 Energy Ports, you can use each of them to connect this multiblock directly to FE to both power it, or extract energy from it.
 
 ---
 
-## How to Build
+## How to build it?
 
-Construct a 7x7x7 cube with specific block types:
-
-- **F** – Energy Storage Frame Block
-- **G** – Vibrant Quartz Glass
-- **O** – Energy Storage Blocks (from 1k up to 256k, or Dense variants)
-- **C** – Energy Storage Controller (only one)
-
-### Layer 1 (Bottom):
-```
-F F F F F F F
-F F F F F F F
-F F F F F F F
-F F F F F F F
-F F F F F F F
-F F F F F F F
-F F F C F F F
-```
-
-### Layers 2–6:
-Each layer follows this same layout:
-```
-F G G G G G F
-G O O O O O G
-G O O O O O G
-G O O O O O G
-G O O O O O G
-G O O O O O G
-F G G G G G F
-```
-
-### Layer 7 (Top):
-```
-F F F F F F F
-F F F F F F F
-F F F F F F F
-F F F F F F F
-F F F F F F F
-F F F F F F F
-F F F F F F F
-```
+There is a reference sheet in JEI. You can also craft the controller, and enable structure preview in there.
 
 ---
 
