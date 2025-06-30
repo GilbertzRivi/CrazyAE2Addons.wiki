@@ -16,16 +16,15 @@
 - [Impulsed Pattern Provider](impulsed_pattern_provider)
 - [Signalling Interface](signalling_interface)
 - [Crafting Scheduler](crafting_scheduler)
-- [Crazy Pattern Provider](crazy_pattern_provider)
 - [Reinforced Matter Condenser](reinforced_matter_condenser)
 - [Stone Cutter Recipes](stone_cutter_recipes)
 - [Auto Builder](auto_builder)
 - [Auto Builder Language](auto_builder_language)
+- [Entropy Cradle](entropy_cradle)
 
 #### Monitoring and Automation
 - [Ampere Meter](ampere_meter)
 - [Auto Enchanter](auto_enchanter)
-- [Crafting Canceler](crafting_canceler)
 - [Entity Ticker](entity_ticker)
 - [Ejector](ejector)
 - [Redstone Emitter](redstone_emitter)
@@ -42,6 +41,7 @@
 - [Penrose Sphere](penrose_sphere)
 - [Wormhole tunnel](wormhole_tunnel)
 - [Energy Storage Multiblock](energy_storage_multiblock)
+- [Energy Interface](energy_interface)
 
 #### Data Variables
 - [ME Data Controller](me_data_controller)
